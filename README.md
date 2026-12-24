@@ -6,6 +6,8 @@ Guilds of Gartok is a turn-based tactical strategy game mixed with guild managem
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇&nbsp;&nbsp;DOWNLOAD THE LATEST VERSION (Windows)</b></a>
+  <br>
+  <a href="https://garcla.itch.io/guilds-of-gartok">Guilds of Gartok on itch.io</a>
 </p>
 
 > Under active development. The current releases are 0.1.x: the game is playable from start to finish, but a lot still changes from one version to the next.
